@@ -1,4 +1,5 @@
 import 'package:galaxy/bottom/bottom_controller.dart';
+import 'package:galaxy/home/controller/image_of_the_day_controller.dart';
 import 'package:galaxy/login/controller/login_controller.dart';
 import 'package:galaxy/profile/profile_controller.dart';
 import 'package:galaxy/login/controller/login_refresh_controller.dart';
@@ -11,6 +12,7 @@ class AllBindings extends Bindings{
   void dependencies() {
     Get.put(SplashController());
     Get.put(BottomController());
+    Get.put(ImageOfTheDayController());
     Get.lazyPut<OnboardingController>(()=>OnboardingController());
     Get.lazyPut<LoginController>(()=> LoginController());
     Get.lazyPut<LoginRefreshController>(()=>LoginRefreshController());
