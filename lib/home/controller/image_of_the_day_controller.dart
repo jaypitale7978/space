@@ -10,7 +10,6 @@ final RxBool isLoading = false.obs;
 
 @override
   void onInit() {
-    // TODO: implement onInit
   fetchImageOfTheDay();
     super.onInit();
   }
@@ -33,5 +32,9 @@ Future<void> fetchImageOfTheDay()async{
   finally{
     isLoading.value=false;
   }
+}
+
+Future<void> saveLocally()async{
+
 }
 }

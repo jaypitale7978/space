@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:flutter/cupertino.dart';
 import 'package:galaxy/bottom/bottom.dart';
 import 'package:galaxy/constants/app_storage.dart';
-import 'package:galaxy/home/home_view.dart';
+import 'package:galaxy/home/view/home_view.dart';
 import 'package:galaxy/login/model/login_model.dart';
 import 'package:get/get.dart';
 import 'package:http/http.dart' as http;

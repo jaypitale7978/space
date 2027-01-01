@@ -3,7 +3,7 @@ import 'package:galaxy/bottom/bottom_controller.dart';
 import 'package:galaxy/constants/AppColors.dart';
 import 'package:galaxy/explore/explore_view.dart';
 import 'package:galaxy/favourites/favourites_view.dart';
-import 'package:galaxy/home/home_view.dart';
+import 'package:galaxy/home/view/home_view.dart';
 import 'package:galaxy/profile/profile_view.dart';
 import 'package:get/get.dart';
 
